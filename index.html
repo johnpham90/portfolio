@@ -5,111 +5,65 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="John Pham — Enterprise Developer & AI Engineer portfolio">
   <title>John Pham | Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="John Pham home">
-      <span class="brand-mark">&lt;/&gt;</span>
-      <span><strong>John Pham</strong><small>Developer Portfolio</small></span>
-    </a>
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a class="active" href="#top">Home</a>
+    <a class="brand" href="#top">John Pham</a>
+    <nav aria-label="Primary navigation">
       <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#stack">Tech Stack</a>
       <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <div class="social-links">
-      <a href="https://github.com/johnpham90" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
-      <a href="https://www.linkedin.com/in/johnpham90" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
-      <a href="mailto:johnpham90@gmail.com" aria-label="Email">✉</a>
-    </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-copy">
-        <h1>Hi, I’m <span>John Pham</span></h1>
-        <h2>Enterprise Developer &amp; AI Engineer</h2>
-        <p>I build scalable, modern solutions with Dynamics 365, Power Platform, and AI. I’m passionate about modernizing legacy systems, automating business processes, and turning data into actionable insights.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects"><span>●</span> View Projects</a>
-          <a class="button secondary" href="https://github.com/johnpham90" target="_blank" rel="noreferrer">⇩ &nbsp; Download Resume</a>
-        </div>
-      </div>
-
-      <div class="hero-dashboard" aria-label="Development dashboard illustration">
-        <div class="window top-window">
-          <div class="window-dots"><i></i><i></i><i></i></div>
-          <div class="code-lines"><b></b><b></b><b></b><b></b><b></b><b></b></div>
-        </div>
-        <div class="window main-window">
-          <div class="window-dots"><i></i><i></i><i></i></div>
-          <div class="dash-grid">
-            <aside><i></i><i></i><i></i><i></i><i></i></aside>
-            <div class="dash-content"><div class="dash-title"></div><div class="dash-cards"><i></i><i></i><i></i></div><div class="dash-chart"><span></span><span></span><span></span><span></span><span></span></div></div>
-          </div>
-        </div>
-        <div class="plant"><i></i><b></b><b></b><b></b><b></b></div>
-        <div class="desk-line"></div>
-      </div>
-
-      <aside class="hero-metrics">
-        <div><span class="metric-icon">♜</span><p><strong>5+ Years</strong><small>Enterprise Development</small></p></div>
-        <div><span class="metric-icon">◈</span><p><strong>20+</strong><small>Project Deliveries</small></p></div>
-        <div><span class="metric-icon">ϟ</span><p><strong>100+</strong><small>North52 Formulas Replaced</small></p></div>
-        <div><span class="metric-icon">▱</span><p><strong>≈ $40K / Year</strong><small>Licensing &amp; Maintenance Savings</small></p></div>
-      </aside>
+      <h1>Hi, I’m <span>John Pham</span></h1>
+      <p class="subtitle">Enterprise Developer &amp; AI Engineer</p>
+      <p>I build scalable, modern solutions with Dynamics 365, Power Platform, and AI.</p>
+      <a class="button" href="#projects">View Projects</a>
     </section>
 
-    <section class="tech-strip" id="stack" aria-label="Core technologies">
-      <div><span class="d365">◆</span><p><strong>Dynamics 365</strong><small>CE / CSM / USD</small></p></div>
-      <div><span class="power">◆</span><p><strong>Power Platform</strong><small>(Automate · Apps · Pages)</small></p></div>
-      <div><span class="azure">▲</span><p><strong>Azure</strong><small>Integrations · Security</small></p></div>
-      <div><span class="openai">◎</span><p><strong>AI &amp; Copilot</strong><small>(Agents · MCP · Automation)</small></p></div>
-      <div><span class="code">&lt;/&gt;</span><p><strong>Full-Stack</strong><small>(C# · .NET · JavaScript · Python)</small></p></div>
-      <div><span class="chart">▥</span><p><strong>Data &amp; Analytics</strong><small>(Models · APIs · Prediction)</small></p></div>
-    </section>
-
-    <section class="projects-section" id="projects">
-      <div class="section-title"><h2><span>⚙</span> Featured Projects</h2><a href="https://github.com/johnpham90" target="_blank" rel="noreferrer">View All Projects <b>→</b></a></div>
+    <section id="projects">
+      <h2>Projects</h2>
       <div class="project-grid">
-        <article class="project-card featured">
-          <div class="project-head"><span class="project-logo d365-logo">◆</span><h3>D365 Modernization</h3><em>Featured</em></div>
-          <p>Modernized legacy business logic by replacing 100+ North52 formulas with Plugins, Power Automate, and Custom APIs.</p>
-          <strong class="value">≈ $40K / year in licensing savings</strong>
-          <div class="tags"><span>C#</span><span>Plugins</span><span>Custom API</span><span>Dataverse</span></div>
+        <article class="card">
+          <h3>Role Changer Tool</h3>
+          <p>Utility for quickly switching security roles in Dynamics 365 to test and validate user access.</p>
+          <ul class="tags"><li>D365</li><li>Security Roles</li><li>JavaScript</li></ul>
+          <a href="https://github.com/johnpham90/RoleChanger" target="_blank" rel="noreferrer">View Repo →</a>
         </article>
-        <article class="project-card">
-          <div class="project-head"><span class="project-logo csm-logo">●</span><h3>Customer Service Workspace</h3></div>
-          <p>Built CSM features including session templates, application tabs, and Omnichannel chat integration to modernize the contact center.</p>
-          <div class="tags"><span>CSW</span><span>Omnichannel</span><span>JavaScript</span><span>D365</span></div>
+        <article class="card">
+          <h3>Utilities App</h3>
+          <p>Collection of handy web-based utilities built with plain HTML, CSS, and JavaScript.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a href="https://github.com/johnpham90/Utilities" target="_blank" rel="noreferrer">View Repo →</a>
         </article>
-        <article class="project-card">
-          <div class="project-head"><span class="project-logo nfl-logo">◆</span><h3>NFL Analytics Engine</h3></div>
-          <p>Data-driven platform for player props, matchup analysis, and predictive modeling using real-time data and historical trends.</p>
-          <div class="tags"><span>Python</span><span>Data Model</span><span>APIs</span><span>Analytics</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-head"><span class="project-logo ai-logo">◎</span><h3>AI Agent + MCP Lab</h3></div>
-          <p>Built AI agents with Copilot and MCP (Model Context Protocol) to automate data access, workflow execution, and business tasks.</p>
-          <div class="tags"><span>AI Agents</span><span>MCP</span><span>Copilot</span><span>Power Platform</span></div>
+        <article class="card">
+          <h3>NFL ETL Process</h3>
+          <p>Python pipeline that scrapes, transforms, and loads NFL data to feed player prop and matchup models.</p>
+          <ul class="tags"><li>Python</li><li>ETL</li><li>Web Scraping</li></ul>
+          <a href="https://github.com/johnpham90/NFL_Model_Scrape" target="_blank" rel="noreferrer">View Repo →</a>
         </article>
       </div>
     </section>
 
-    <section class="details-grid" id="experience">
-      <article class="about-card" id="about"><div class="detail-title"><span>♙</span><h2>About Me</h2></div><p>Senior Consultant with 5+ years of experience delivering enterprise solutions for federal clients. Skilled in Dynamics 365, Power Platform, and AI-driven automation.</p><a class="detail-button" href="https://www.linkedin.com/in/johnpham90" target="_blank" rel="noreferrer">More About Me <span>→</span></a></article>
-      <article class="achievement-card"><div class="detail-title"><span>◎</span><h2>Key Achievements</h2></div><ul><li>Modernized business rules (100+ North52 formulas replaced)</li><li>≈ $40K annual cost savings in licensing and maintenance</li><li>Delivered D365 contact center (CSW) enhancements</li><li>Built AI agents and MCP integrations with Copilot</li><li>Designed scalable integrations and custom APIs</li></ul></article>
-      <article class="stack-card"><div class="detail-title"><span>◈</span><h2>Tech Stack</h2></div><div class="stack-icons"><span class="blue">◆</span><span class="pink">◆</span><span class="azure">▲</span><span class="purple">C#</span><span class="red">.NET</span><span class="yellow">JS</span><span class="python">Py</span><span class="sql">DB</span><span class="github">GH</span><span class="docker">◉</span></div></article>
+    <section id="about">
+      <h2>About</h2>
+      <p>Senior Consultant with 5+ years of experience delivering enterprise solutions for federal clients. Skilled in Dynamics 365, Power Platform, and AI-driven automation.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <a href="https://github.com/johnpham90" target="_blank" rel="noreferrer">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/johnpham90" target="_blank" rel="noreferrer">LinkedIn</a> ·
+        <a href="mailto:johnpham90@gmail.com">Email</a>
+      </p>
     </section>
   </main>
 
-  <footer><p>© 2026 John Pham · Developer Portfolio</p></footer>
+  <footer><p>© 2026 John Pham</p></footer>
 </body>
 </html>
