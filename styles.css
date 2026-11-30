@@ -26,7 +26,8 @@ h2 .icon{color:var(--cyan)}
 .card h3{margin:0 0 10px;font-size:17px;display:flex;align-items:center;gap:10px}
 .badge{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 30%,#0a1025);color:var(--c)}
 .card p{color:var(--muted);font-size:14px;margin:0 0 14px;flex:1}
-.card>a{margin-top:14px;font-weight:700;font-size:14px;color:var(--c)}
+.card>a{margin-top:10px;font-weight:700;font-size:14px;color:var(--c)}
+.card .tags+a{margin-top:14px}
 .tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0}
 .tags li{font-size:12px;padding:4px 10px;border-radius:999px;background:#252b51;border:1px solid #3a4571}
 .details-grid{display:grid;grid-template-columns:1fr 1.4fr;border-top:1px solid #24304f;margin-top:30px}
