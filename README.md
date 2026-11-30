@@ -16,6 +16,7 @@ Then visit `http://localhost:8000`.
 
 - [Utilities](https://github.com/johnpham90/Utilities) — [live demo](https://utilities-ecru.vercel.app)
 - [RoleChanger](https://github.com/johnpham90/RoleChanger)
+- [NFL Data Platform](https://github.com/johnpham90/NFL_Model_Scrape): [Scraping repository](https://github.com/johnpham90/NFL_Model_Scrape) and [ETL repository](https://github.com/johnpham90/NFL_Model_ETL)
 
 ## GitHub Pages
 
