@@ -3,145 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="JohnCodes — developer portfolio featuring practical web and enterprise applications.">
-  <title>JohnCodes | Developer Portfolio</title>
+  <meta name="description" content="John Pham — Enterprise Developer & AI Engineer portfolio">
+  <title>John Pham | Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="JohnCodes home">
-      <span class="brand-mark">JC</span>
-      <span>JohnCodes</span>
+    <a class="brand" href="#top" aria-label="John Pham home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span><strong>John Pham</strong><small>Developer Portfolio</small></span>
     </a>
     <nav class="nav-links" aria-label="Primary navigation">
+      <a class="active" href="#top">Home</a>
       <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#stack">Tech Stack</a>
       <a href="#about">About</a>
-      <a class="nav-button" href="https://github.com/johnpham90" target="_blank" rel="noreferrer">GitHub ↗</a>
     </nav>
+    <div class="social-links">
+      <a href="https://github.com/johnpham90" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+      <a href="https://www.linkedin.com/in/johnpham90" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+      <a href="mailto:johnpham90@gmail.com" aria-label="Email">✉</a>
+    </div>
   </header>
 
   <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Developer portfolio</p>
-        <h1 id="hero-title">I build useful software <em>with purpose.</em></h1>
-        <p class="hero-lede">Practical web experiences and enterprise tools designed around real workflows, clear interfaces, and maintainable code.</p>
+        <h1>Hi, I’m <span>John Pham</span></h1>
+        <h2>Enterprise Developer &amp; AI Engineer</h2>
+        <p>I build scalable, modern solutions with Dynamics 365, Power Platform, and AI. I’m passionate about modernizing legacy systems, automating business processes, and turning data into actionable insights.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore projects <span>↓</span></a>
-          <a class="button button-secondary" href="https://github.com/johnpham90" target="_blank" rel="noreferrer">View GitHub</a>
+          <a class="button primary" href="#projects"><span>●</span> View Projects</a>
+          <a class="button secondary" href="https://github.com/johnpham90" target="_blank" rel="noreferrer">⇩ &nbsp; Download Resume</a>
         </div>
       </div>
-      <div class="hero-visual" aria-label="Featured project preview">
-        <div class="preview-window">
-          <div class="window-bar"><i></i><i></i><i></i><span>Utilities customer portal</span></div>
-          <div class="preview-content">
-            <aside>
-              <strong>⚡</strong>
-              <span class="active"></span><span></span><span></span><span></span>
-            </aside>
-            <div class="preview-main">
-              <div class="preview-head"><div><small>Current balance</small><b>$99.14</b></div><div class="avatar">JP</div></div>
-              <div class="chart-card"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Usage history</span></div>
-              <div class="preview-stats"><div><small>Paid</small><b>8</b></div><div><small>Usage</small><b>640 kWh</b></div></div>
-            </div>
+
+      <div class="hero-dashboard" aria-label="Development dashboard illustration">
+        <div class="window top-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <div class="code-lines"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+        <div class="window main-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <div class="dash-grid">
+            <aside><i></i><i></i><i></i><i></i><i></i></aside>
+            <div class="dash-content"><div class="dash-title"></div><div class="dash-cards"><i></i><i></i><i></i></div><div class="dash-chart"><span></span><span></span><span></span><span></span><span></span></div></div>
           </div>
         </div>
+        <div class="plant"><i></i><b></b><b></b><b></b><b></b></div>
+        <div class="desk-line"></div>
+      </div>
+
+      <aside class="hero-metrics">
+        <div><span class="metric-icon">♜</span><p><strong>5+ Years</strong><small>Enterprise Development</small></p></div>
+        <div><span class="metric-icon">◈</span><p><strong>20+</strong><small>Project Deliveries</small></p></div>
+        <div><span class="metric-icon">ϟ</span><p><strong>100+</strong><small>North52 Formulas Replaced</small></p></div>
+        <div><span class="metric-icon">▱</span><p><strong>≈ $40K / Year</strong><small>Licensing &amp; Maintenance Savings</small></p></div>
+      </aside>
+    </section>
+
+    <section class="tech-strip" id="stack" aria-label="Core technologies">
+      <div><span class="d365">◆</span><p><strong>Dynamics 365</strong><small>CE / CSM / USD</small></p></div>
+      <div><span class="power">◆</span><p><strong>Power Platform</strong><small>(Automate · Apps · Pages)</small></p></div>
+      <div><span class="azure">▲</span><p><strong>Azure</strong><small>Integrations · Security</small></p></div>
+      <div><span class="openai">◎</span><p><strong>AI &amp; Copilot</strong><small>(Agents · MCP · Automation)</small></p></div>
+      <div><span class="code">&lt;/&gt;</span><p><strong>Full-Stack</strong><small>(C# · .NET · JavaScript · Python)</small></p></div>
+      <div><span class="chart">▥</span><p><strong>Data &amp; Analytics</strong><small>(Models · APIs · Prediction)</small></p></div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="section-title"><h2><span>⚙</span> Featured Projects</h2><a href="https://github.com/johnpham90" target="_blank" rel="noreferrer">View All Projects <b>→</b></a></div>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-head"><span class="project-logo d365-logo">◆</span><h3>D365 Modernization</h3><em>Featured</em></div>
+          <p>Modernized legacy business logic by replacing 100+ North52 formulas with Plugins, Power Automate, and Custom APIs.</p>
+          <strong class="value">≈ $40K / year in licensing savings</strong>
+          <div class="tags"><span>C#</span><span>Plugins</span><span>Custom API</span><span>Dataverse</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-head"><span class="project-logo csm-logo">●</span><h3>Customer Service Workspace</h3></div>
+          <p>Built CSM features including session templates, application tabs, and Omnichannel chat integration to modernize the contact center.</p>
+          <div class="tags"><span>CSW</span><span>Omnichannel</span><span>JavaScript</span><span>D365</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-head"><span class="project-logo nfl-logo">◆</span><h3>NFL Analytics Engine</h3></div>
+          <p>Data-driven platform for player props, matchup analysis, and predictive modeling using real-time data and historical trends.</p>
+          <div class="tags"><span>Python</span><span>Data Model</span><span>APIs</span><span>Analytics</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-head"><span class="project-logo ai-logo">◎</span><h3>AI Agent + MCP Lab</h3></div>
+          <p>Built AI agents with Copilot and MCP (Model Context Protocol) to automate data access, workflow execution, and business tasks.</p>
+          <div class="tags"><span>AI Agents</span><span>MCP</span><span>Copilot</span><span>Power Platform</span></div>
+        </article>
       </div>
     </section>
 
-    <section class="project-section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span></span> Selected work</p><h2 id="projects-title">Projects</h2></div>
-        <p>A collection of applications built to solve practical problems and explore new ideas.</p>
-      </div>
-
-      <article class="project-card">
-        <div class="project-preview utility-preview">
-          <div class="mock-browser">
-            <div class="mock-bar"><i></i><i></i><i></i></div>
-            <div class="mock-dashboard">
-              <div class="mock-sidebar"><strong>⚡</strong><span></span><span></span><span></span><span></span></div>
-              <div class="mock-body">
-                <div class="mock-title"><span>Your bills</span><b>•••</b></div>
-                <div class="mock-banner"><small>Amount due</small><strong>$99.14</strong><span>Due soon</span></div>
-                <div class="mock-chart"><div class="line-chart"></div><small>Monthly usage</small></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-number">01</div>
-          <p class="project-type">Customer portal · Front-end application</p>
-          <h3>Utilities</h3>
-          <p class="project-description">A responsive utility customer portal prototype for viewing bills, tracking usage, making simulated payments, submitting service requests, and downloading statements.</p>
-          <ul class="tech-list" aria-label="Technologies used"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Chart.js</li><li>jsPDF</li></ul>
-          <div class="project-links">
-            <a class="text-link" href="https://utilities-ecru.vercel.app" target="_blank" rel="noreferrer">Live demo <span>↗</span></a>
-            <a class="text-link" href="https://github.com/johnpham90/Utilities" target="_blank" rel="noreferrer">View code <span>↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card project-card-reverse">
-        <div class="project-preview role-preview">
-          <div class="desktop-window">
-            <div class="desktop-title"><span>RoleChanger</span><i>—</i><i>□</i><i>×</i></div>
-            <div class="role-form">
-              <label>Environment <b>▾</b></label><span>Production</span>
-              <label>Business unit <b>▾</b></label><span>North Region</span>
-              <label>Security role <b>▾</b></label><span>Field User</span>
-              <div class="role-actions"><i>Remove</i><i>Apply role</i></div>
-            </div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-number">02</div>
-          <p class="project-type">Enterprise tool · Windows application</p>
-          <h3>RoleChanger</h3>
-          <p class="project-description">A C# Windows Forms administration utility for Dynamics 365 that streamlines business unit changes, security roles, team memberships, and authorized-user workflows.</p>
-          <ul class="tech-list" aria-label="Technologies used"><li>C#</li><li>.NET 4.7.2</li><li>WinForms</li><li>Dynamics 365</li></ul>
-          <div class="project-links">
-            <a class="text-link" href="https://github.com/johnpham90/RoleChanger" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-preview nfl-preview">
-          <div class="pipeline-window">
-            <div class="pipeline-stage"><span>01</span><b>Scrape</b><small>Schedules · games · drives · players</small></div>
-            <div class="pipeline-arrow">→</div>
-            <div class="pipeline-stage"><span>02</span><b>Transform</b><small>Normalize · enrich · validate</small></div>
-            <div class="pipeline-arrow">→</div>
-            <div class="pipeline-stage"><span>03</span><b>Load</b><small>PostgreSQL · Prefect flows</small></div>
-          </div>
-        </div>
-        <div class="project-info">
-          <div class="project-number">03</div>
-          <p class="project-type">Data engineering · Automated pipeline</p>
-          <h3>NFL Data Platform</h3>
-          <p class="project-description">An end-to-end NFL statistics system combining scheduled web scraping, Chrome-based collection, data transformation, and PostgreSQL loading. It organizes game, team, player, and drive data for model-ready analysis.</p>
-          <ul class="tech-list" aria-label="Technologies used"><li>Python</li><li>Pandas</li><li>BeautifulSoup</li><li>Prefect</li><li>PostgreSQL</li></ul>
-          <div class="project-links">
-            <a class="text-link" href="https://github.com/johnpham90/NFL_Model_Scrape" target="_blank" rel="noreferrer">Scrape repository <span>↗</span></a>
-            <a class="text-link" href="https://github.com/johnpham90/NFL_Model_ETL" target="_blank" rel="noreferrer">ETL repository <span>↗</span></a>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="about-section" id="about">
-      <p class="eyebrow"><span></span> About</p>
-      <h2>Software should feel clear,<br><em>not complicated.</em></h2>
-      <p>I’m interested in building tools that make complex work easier—from responsive customer experiences to enterprise workflows.</p>
-      <a class="button button-primary" href="https://github.com/johnpham90" target="_blank" rel="noreferrer">Connect on GitHub <span>↗</span></a>
+    <section class="details-grid" id="experience">
+      <article class="about-card" id="about"><div class="detail-title"><span>♙</span><h2>About Me</h2></div><p>Senior Consultant with 5+ years of experience delivering enterprise solutions for federal clients. Skilled in Dynamics 365, Power Platform, and AI-driven automation.</p><a class="detail-button" href="https://www.linkedin.com/in/johnpham90" target="_blank" rel="noreferrer">More About Me <span>→</span></a></article>
+      <article class="achievement-card"><div class="detail-title"><span>◎</span><h2>Key Achievements</h2></div><ul><li>Modernized business rules (100+ North52 formulas replaced)</li><li>≈ $40K annual cost savings in licensing and maintenance</li><li>Delivered D365 contact center (CSW) enhancements</li><li>Built AI agents and MCP integrations with Copilot</li><li>Designed scalable integrations and custom APIs</li></ul></article>
+      <article class="stack-card"><div class="detail-title"><span>◈</span><h2>Tech Stack</h2></div><div class="stack-icons"><span class="blue">◆</span><span class="pink">◆</span><span class="azure">▲</span><span class="purple">C#</span><span class="red">.NET</span><span class="yellow">JS</span><span class="python">Py</span><span class="sql">DB</span><span class="github">GH</span><span class="docker">◉</span></div></article>
     </section>
   </main>
 
-  <footer><a class="brand" href="#top"><span class="brand-mark">JC</span><span>JohnCodes</span></a><p>© 2026 JohnCodes</p></footer>
+  <footer><p>© 2026 John Pham · Developer Portfolio</p></footer>
 </body>
 </html>
